@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mmm-bayes"
+version = "0.1.0"
+description = "Marketing Mix Modeling — adstock + Hill saturation + hierarchical Bayes"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "pandas",
+  "scikit-learn>=1.4",
+  "statsmodels>=0.14",
+  "scipy",
+  "matplotlib",
+  "seaborn",
+  "fastapi",
+  "uvicorn[standard]",
+  "pydantic>=2",
+  "joblib",
+  "pyarrow",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+  "httpx",
+  "ruff",
+  "jupyterlab",
+  "nbformat",
+]
+bayes = [
+  "pymc>=5.10",
+  "arviz>=0.17",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

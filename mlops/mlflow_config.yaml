@@ -1,0 +1,7 @@
+experiment_name: "marketing_mix_bayesian"
+tracking_uri: "./mlruns"
+artifact_location: "./mlruns/artifacts"
+tags:
+  portfolio: "asad-mads"
+  category: "01_classical_ml"
+  project_id: "08_marketing_mix_bayesian"
